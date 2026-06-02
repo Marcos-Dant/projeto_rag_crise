@@ -1,0 +1,11 @@
+.env
+env
+__pycache__/
+*.pyc
+.streamlit/
+.streamlit-server.pid
+_qa_pdf_pages/
+.venv/
+venv/
+docs/
+vectorstore/
